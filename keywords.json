@@ -1,0 +1,13 @@
+[
+    {
+        "middleware": ""
+    },
+    {
+        "pydantic": "",
+        "runtime": "",
+        "validation": ""
+    },
+    {
+        "CORS": "Cross-Origin Resource Sharing"
+    }
+]
